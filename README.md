@@ -1,2 +1,2 @@
-#example repository
+# example repository
 hello word
